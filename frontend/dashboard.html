@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/styles.css">
+  <title>UsedStore - Dashboard</title>
+</head>
+<body>
+  <!-- Navbar -->
+  <div class="navbar">
+    <h2>UsedStore Dashboard</h2>
+    <div style="display: flex; gap: 15px; align-items: center;">
+      <span class="user-info" id="userGreeting">Welcome!</span>
+      <button id="logoutBtn">Logout</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- Dashboard Header -->
+    <div class="dashboard-header">
+      <div>
+        <h1>Dashboard</h1>
+        <p class="user-info">Upload and manage your products, or browse items for sale</p>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="dashboard-content">
+      <!-- Upload Section -->
+      <div class="upload-section">
+        <form id="uploadForm">
+          <h2>Upload Product</h2>
+          <input type="text" name="name" placeholder="Product Name" required>
+          <textarea name="description" placeholder="Description" required></textarea>
+          <input type="number" name="price" placeholder="Price" step="0.01" required>
+          <input type="text" name="location" placeholder="Location" required>
+          <input type="text" name="contact" placeholder="Contact Info" required>
+          <input type="text" name="category" placeholder="Category (optional)">
+          <input type="file" name="image" accept="image/*" required>
+          <button type="submit">Upload Product</button>
+        </form>
+      </div>
+
+      <!-- Products Section -->
+      <div class="products-section">
+        <h2>Available Products</h2>
+        <div id="productListContainer">
+          <div class="empty-state">
+            <p>Loading products...</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>

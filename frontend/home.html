@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/styles.css">
+  <title>UsedStore - Welcome</title>
+  <style>
+    .landing-navbar {
+      background-color: #2c3e50;
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0;
+      border-radius: 0;
+    }
+
+    .landing-navbar h1 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    .nav-buttons {
+      display: flex;
+      gap: 10px;
+    }
+
+    .nav-buttons button {
+      background-color: #3498db;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      cursor: pointer;
+      border-radius: 4px;
+      font-size: 14px;
+      font-weight: 600;
+      transition: background-color 0.3s;
+    }
+
+    .nav-buttons button:hover {
+      background-color: #2980b9;
+    }
+
+    .nav-buttons button.secondary {
+      background-color: #95a5a6;
+    }
+
+    .nav-buttons button.secondary:hover {
+      background-color: #7f8c8d;
+    }
+
+    .hero-section {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+      margin-bottom: 60px;
+      border-radius: 8px;
+    }
+
+    .hero-section h2 {
+      font-size: 48px;
+      margin: 0 0 20px 0;
+      font-weight: 700;
+    }
+
+    .hero-section p {
+      font-size: 20px;
+      margin: 0 0 40px 0;
+      opacity: 0.9;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .hero-buttons button {
+      padding: 15px 40px;
+      font-size: 16px;
+      font-weight: 600;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    .hero-buttons .btn-primary {
+      background-color: white;
+      color: #2c3e50;
+    }
+
+    .hero-buttons .btn-primary:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .hero-buttons .btn-secondary {
+      background-color: rgba(255,255,255,0.2);
+      color: white;
+      border: 2px solid white;
+    }
+
+    .hero-buttons .btn-secondary:hover {
+      background-color: rgba(255,255,255,0.3);
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin: 60px 0;
+    }
+
+    .feature-card {
+      background: white;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .feature-icon {
+      font-size: 48px;
+      margin-bottom: 15px;
+    }
+
+    .feature-card h3 {
+      color: #2c3e50;
+      margin: 15px 0;
+      font-size: 20px;
+    }
+
+    .feature-card p {
+      color: #7f8c8d;
+      line-height: 1.6;
+    }
+
+    .info-section {
+      background: white;
+      padding: 40px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      margin: 40px 0;
+    }
+
+    .info-section h3 {
+      color: #2c3e50;
+      margin-top: 0;
+    }
+
+    .info-section ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .info-section li {
+      padding: 10px 0;
+      color: #555;
+      border-bottom: 1px solid #ecf0f1;
+    }
+
+    .info-section li:last-child {
+      border-bottom: none;
+    }
+
+    .info-section li:before {
+      content: "✓ ";
+      color: #27ae60;
+      font-weight: bold;
+      margin-right: 10px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <div class="landing-navbar">
+    <h1>🛍️ UsedStore</h1>
+    <div class="nav-buttons">
+      <button class="secondary" onclick="window.location.href='search.html'">Browse Products</button>
+      <button onclick="window.location.href='dashboard.html'">Dashboard</button>
+      <button class="secondary" onclick="window.location.href='index.html'">Login</button>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <div class="hero-section">
+    <h2>Welcome to UsedStore</h2>
+    <p>Buy and sell used products in your community</p>
+    <div class="hero-buttons">
+      <button class="btn-primary" onclick="window.location.href='search.html'">View Available Products</button>
+      <button class="btn-secondary" onclick="handleUpload()">Upload a Product</button>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <div class="container">
+    <!-- Features Section -->
+    <div class="features">
+      <div class="feature-card">
+        <div class="feature-icon">📦</div>
+        <h3>Browse Products</h3>
+        <p>Explore a wide variety of used products from sellers in your area. Find great deals on items you need!</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📤</div>
+        <h3>Sell Your Items</h3>
+        <p>Upload your used products easily. Set your own prices and connect with interested buyers.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">💰</div>
+        <h3>Great Deals</h3>
+        <p>Get amazing prices on quality used items. Save money by buying second-hand from trusted sellers.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🤝</div>
+        <h3>Community</h3>
+        <p>Join thousands of buyers and sellers. Grow your network and support local commerce.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔒</div>
+        <h3>Secure</h3>
+        <p>Your data is safe with us. Secure authentication and safe transactions.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📍</div>
+        <h3>Local</h3>
+        <p>Find products near you. Filter by location to get items in your neighborhood.</p>
+      </div>
+    </div>
+
+    <!-- How It Works Section -->
+    <div class="info-section">
+      <h3>🚀 How to Get Started</h3>
+      <ul>
+        <li><strong>Browse:</strong> Start by browsing available products without logging in</li>
+        <li><strong>Create Account:</strong> Sign up or log in to upload your own products</li>
+        <li><strong>Upload:</strong> Add product details, price, images, and contact information</li>
+        <li><strong>Connect:</strong> Connect with buyers interested in your items</li>
+        <li><strong>Transact:</strong> Arrange pickup or delivery based on your preferences</li>
+      </ul>
+    </div>
+
+    <!-- Benefits Section -->
+    <div class="info-section">
+      <h3>💡 Why Choose UsedStore?</h3>
+      <ul>
+        <li>Easy-to-use platform for buying and selling</li>
+        <li>Wide variety of product categories</li>
+        <li>Local marketplace to minimize shipping costs</li>
+        <li>Direct contact with sellers and buyers</li>
+        <li>Transparent pricing with no hidden fees</li>
+      </ul>
+    </div>
+
+    <!-- Call to Action -->
+    <div style="text-align: center; margin: 60px 0;">
+      <h2 style="color: #2c3e50; margin-bottom: 20px;">Ready to Get Started?</h2>
+      <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+        <button class="hero-buttons" style="padding: 12px 30px; background-color: #27ae60; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; font-weight: 600;" onclick="window.location.href='search.html'">
+          Browse Now
+        </button>
+        <button class="hero-buttons" style="padding: 12px 30px; background-color: #3498db; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; font-weight: 600;" onclick="handleUpload()">
+          Upload a Product
+        </button>
+        <button class="hero-buttons" style="padding: 12px 30px; background-color: #95a5a6; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; font-weight: 600;" onclick="window.location.href='index.html'">
+          Login/Register
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer style="background-color: #2c3e50; color: white; text-align: center; padding: 20px; margin-top: 60px;">
+    <p>&copy; 2026 UsedStore. All rights reserved. | Buy & Sell Locally</p>
+    <p style="margin-top: 5px; font-size: 14px; opacity: 0.8;">Developed by Adomaster from ThinkLab Solutions</p>
+  </footer>
+
+  <script>
+    function handleUpload() {
+      const token = localStorage.getItem('token');
+      if (!token) {
+        alert('Please log in first to upload a product.');
+        window.location.href = 'index.html';
+      } else {
+        window.location.href = 'dashboard.html';
+      }
+    }
+  </script>
+</body>
+</html>
